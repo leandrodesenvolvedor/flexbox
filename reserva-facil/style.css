@@ -1,0 +1,135 @@
+/* ===== Container: limita a largura e centraliza o conteúdo ===== */
+.container {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0 16px;
+}
+/* Nenhuma imagem passa da largura de quem a contém */
+img {
+ max-width: 100%;
+ height: auto;
+}
+/* ===== Cabeçalho: nome à esquerda, menu à direita ===== */
+header {
+ padding: 16px 0;
+}
+header .container {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 8px 24px;
+}
+main section {
+ padding: 48px 0;
+}
+/* ===== Hero: texto e imagem lado a lado ===== */
+#hero .container {
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ gap: 32px;
+}
+
+.hero-texto,
+.hero-imagem {
+ flex: 1 1 300px;
+ min-width: 0;
+}
+.hero-texto p {
+ margin: 12px 0 20px;
+}
+.hero-imagem {
+ border-radius: 16px;
+}
+/* ===== Funcionalidades: cartões que quebram de linha ===== */
+#funcionalidades ul {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 16px;
+ list-style: none;
+ padding-left: 0;
+ margin-top: 24px;
+}
+#funcionalidades li {
+ flex: 1 1 240px;
+ background-color: #ffffff;
+ border: 1px solid #e2e8f0;
+ border-radius: 12px;
+ padding: 20px;
+}
+/* ===== Demonstração: imagens lado a lado ===== */
+.galeria {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 16px;
+ margin-top: 24px;
+}
+.galeria img {
+ flex: 1 1 280px;
+ min-width: 0;
+ border: 1px solid #e2e8f0;
+ border-radius: 8px;
+}
+/* ===== Formulário: um campo por linha, com espaço ===== */
+form {
+ max-width: 600px;
+ margin-top: 24px;
+}
+form div {
+ margin-bottom: 16px;
+}
+label {
+ display: block;
+  font-weight: 600;
+ margin-bottom: 4px;
+}
+input,
+select,
+textarea {
+ width: 100%;
+ padding: 10px 12px;
+ border: 1px solid #cbd5e1;
+ border-radius: 8px;
+ font: inherit;
+}
+.campo-termos {
+ display: flex;
+ align-items: center;
+ gap: 8px;
+}
+.campo-termos input {
+ width: auto;
+}
+.campo-termos label {
+ margin-bottom: 0;
+ font-weight: 400;
+}
+button {
+ padding: 12px 24px;
+ border: none;
+ border-radius: 8px;
+ background-color: var(--cor-primaria);
+ color: #ffffff;
+ font: inherit;
+ font-weight: 600;
+ cursor: pointer;
+}
+/* ===== Rodapé: três colunas ===== */
+footer {
+ background-color: var(--cor-primaria);
+ color: #ffffff;
+ padding: 32px 0;
+}
+footer .container {
+ display: flex;
+ justify-content: space-between;
+ flex-wrap: wrap;
+ gap: 24px;
+}
+footer ul {
+ list-style: none;
+}
+footer a {
+ color: #ffffff;
+}
